@@ -1,0 +1,5 @@
+# Smart Library Management System - Unit 1 runs purely on Python Standard Library.
+# Python 3.8+ is sufficient; no external runtime packages are required.
+
+# Optional dependency only if regenerating PNG flowchart diagrams:
+# matplotlib>=3.7.0
